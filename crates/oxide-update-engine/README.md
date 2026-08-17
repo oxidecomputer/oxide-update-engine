@@ -15,7 +15,7 @@ The `oxide-update-engine` crate provides the execution engine for
 running update steps.
 
 * For types-only consumers (e.g. API clients), see
-  [`oxide-update-engine-types`](https://docs.rs/oxide-update-engine-types/0.1.2/oxide_update_engine_types/index.html).
+  [`oxide-update-engine-types`][oxide_update_engine_types].
 * For code to display update engine events as a human-readable
   stream, see [`oxide-update-engine-display`](https://docs.rs/oxide-update-engine-display).
 
@@ -69,6 +69,8 @@ engine.execute().await?;
 For more complex engines, including engines that have nested local and
 remote steps, see [the full
 example](https://github.com/oxidecomputer/oxide-update-engine/blob/main/e2e-example/src/main.rs).
+
+[oxide_update_engine_types]: https://docs.rs/oxide-update-engine-types/0.1.2/oxide_update_engine_types/index.html "module oxide_update_engine_types"
 <!-- cargo-sync-rdme ]] -->
 
 ## License
